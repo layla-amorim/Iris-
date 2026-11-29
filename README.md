@@ -1,5 +1,4 @@
-# Iris-
- ÍRIS — Cores em Comando
+# ÍRIS — Cores em Comando
 
 **Seu laboratório de design criativo.**
 
