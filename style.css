@@ -1,0 +1,79 @@
+body {
+
+background: linear-gradient(145deg,#DCE5FA,#F4F6FF,
+                            #D8C8F5,#FFF0C2);
+color: #29234D;
+border-radius: 9px;     
+padding: 12px;
+text-align: center;      
+font-family: Arial;
+}
+
+h1 {
+
+color: #4939B8;   
+font-size: 40px;
+letter-spacing: 6px;
+font-weight: normal;
+text-transform: uppercase;
+  
+}
+section {
+
+background-color: #FFFFFF;
+border-radius: 16px; 
+padding: 20px;
+margin: 20px;
+
+}
+
+.Gerador{ 
+  
+  background-color: #FFFFFF;
+  border: 1px solid #A6AFE8;
+  
+  
+  
+}
+.Gerador h2{
+  color:#4939B8;
+  font-weight: normal;
+  text-align: left ;
+}
+
+.Gerador button{
+  
+  background-color:#4939B8;
+  color:#FFFFFF;
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 16px;
+  border: none;
+  font-weight: bold;
+}
+
+.Paleta{
+ 
+  background-color:#DCE5FA;
+  border: 1px solid #FFFFFF;
+
+}
+
+.Paleta h2{
+  color:#4939B8;
+  font-weight: normal;
+  text-align: left;
+}
+
+.Paleta button{
+
+  background-color:#FFB91D;
+  color:#29234D;
+  width: 100%;
+  padding: 15px;
+  border-radius:12px;
+  font-size: 16px;
+  border: none;
+  font-weight:bold ;
+}
